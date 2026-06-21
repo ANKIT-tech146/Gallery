@@ -1,0 +1,16 @@
+.grid {
+  columns: 4 220px;
+  column-gap: 12px;
+}
+
+@media (max-width: 900px) {
+  .grid {
+    columns: 3 180px;
+  }
+}
+
+@media (max-width: 600px) {
+  .grid {
+    columns: 2 140px;
+  }
+}
